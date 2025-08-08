@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>UC Majors Explorer — Full</title><link rel="stylesheet" href="styles.css" />
+</head><body>
+<header><h1>UC Majors Explorer — Full</h1>
+<p>Search and browse UC undergraduate majors extracted from the provided PDF. Click a major for details. Campus pages are available below.</p>
+<nav><a href="campus_Davis.html">Davis</a> | <a href="campus_Irvine.html">Irvine</a> | <a href="campus_Los_Angeles.html">Los Angeles</a> | <a href="campus_Merced.html">Merced</a> | <a href="campus_Riverside.html">Riverside</a> | <a href="campus_San_Diego.html">San Diego</a> | <a href="campus_Santa_Barbara.html">Santa Barbara</a> | <a href="campus_Santa_Cruz.html">Santa Cruz</a>
+</nav>
+<div class="controls">
+  <input id="search" placeholder="Search majors, keywords, careers..." />
+  <select id="areaFilter"><option value="">All Areas</option></select>
+  <select id="campusFilter"><option value="">All Campuses</option></select>
+</div>
+</header>
+<main><section id="list" class="list"></section><aside id="detail" class="detail"><div id="detailInner"><h2>Select a major</h2><p>Click a major to view details.</p></div></aside></main>
+<footer><small>Generated from UC_UG_Majors.pdf. Edit data/majors_full.json to improve content.</small></footer>
+<script src="app_full.js"></script>
+</body></html>
